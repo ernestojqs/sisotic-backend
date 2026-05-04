@@ -1,0 +1,10 @@
+input VerifyCode {
+    email: Email!
+    submittedCode: String!
+    isResetPassword: Boolean
+}
+
+input SendVerificationCode {
+    email: Email!
+}
+

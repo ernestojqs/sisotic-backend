@@ -1,0 +1,19 @@
+__debug_bin*
+vendor/
+files/
+generate/
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# TLS certs (local dev)
+*.pem
+*.key
+
+# Logs
+*.log
+
+# OS
+.DS_Store
